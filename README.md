@@ -66,15 +66,14 @@ reasoning appear instantly.
    ```
    OPENAI_API_KEY = "your-key-here"
    ```
-4. You'll get a public URL like `yourapp.streamlit.app` — drop that
-   straight into your Upwork profile and Loom video description.
+4. You'll get a public URL like `yourapp.streamlit.app` to share.
 
 Keep an eye on API usage if the link is public — anyone with the link
 can trigger a scoring call. Fine for a demo running for a few days;
 if you want it always-on later, add simple rate limiting or take it
-down after your Loom is recorded.
+down when the demo is over.
 
-## Portfolio pitch (use this framing in your Loom + Upwork description)
+## Summary
 
 > "Built an AI agent that reads inbound sales leads, scores buying
 > intent in real time, and automatically routes hot leads to the
